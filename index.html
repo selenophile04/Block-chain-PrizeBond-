@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prize Bond System - Bangladesh</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>Prize Bond System Bangladesh</h1>
+                <p>Check Latest Lottery Results & Search Bonds</p>
+            </div>
+            <a href="login.html" class="btn-login-small">Login</a>
+        </header>
+
+        <main>
+            <!-- Bond Search Section -->
+            <div class="card">
+                <h2>Search Bond Number</h2>
+                <form id="bondSearchForm">
+                    <div class="search-container">
+                        <input type="text" id="bondSearchInput" placeholder="Enter bond number (e.g., 1005) or range (e.g., 1000-1050)">
+                        <button type="submit" class="btn btn-secondary">Search</button>
+                    </div>
+                </form>
+                <div id="searchResults"></div>
+            </div>
+
+            <!-- Latest Lottery Results -->
+            <div class="card">
+                <h2>Latest Lottery Results</h2>
+                <div id="latestLotteryResults">
+                    <p class="empty-state">Loading...</p>
+                </div>
+            </div>
+
+            <!-- Lottery History -->
+            <div class="card">
+                <h2>All Lottery Draws</h2>
+                <div id="lotteryHistoryList">
+                    <p class="empty-state">Loading...</p>
+                </div>
+            </div>
+
+            <div id="statusMessage" class="status-message"></div>
+        </main>
+    </div>
+
+    <!-- Lottery Details Modal -->
+    <div id="lotteryModal" class="modal">
+        <div class="modal-content">
+            <span class="close-lottery">&times;</span>
+            <h2>Lottery Winners</h2>
+            <div id="lotteryWinners"></div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+        if (typeof ethers === 'undefined') {
+            console.error('Ethers.js failed to load');
+        } else {
+            console.log('Ethers.js loaded successfully');
+        }
+    </script>
+    <script src="js/contract-config.js"></script>
+    <script src="js/official-results.js"></script>
+    <script src="js/landing.js"></script>
+</body>
+</html>

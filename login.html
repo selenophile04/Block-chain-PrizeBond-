@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Prize Bond System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Prize Bond System</h1>
+            <p>Login to your account</p>
+        </header>
+
+        <main>
+            <div class="landing">
+                <div class="card">
+                    <h2>Admin Login</h2>
+                    <p>Access admin dashboard to manage bonds and lotteries</p>
+                    <button id="adminLoginBtn" class="btn btn-primary">Login as Admin</button>
+                </div>
+
+                <div class="card">
+                    <h2>Customer Login</h2>
+                    <p>Access your account to buy bonds and check winnings</p>
+                    <button id="customerLoginBtn" class="btn btn-secondary">Login as Customer</button>
+                </div>
+
+                <div class="card">
+                    <h2>Customer Registration</h2>
+                    <p>New customer? Register your account here</p>
+                    <a href="customer-register.html" class="btn btn-success">Register Now</a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="index.html" class="btn-back">← Back to Home</a>
+            </div>
+
+            <div id="statusMessage" class="status-message"></div>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <script src="js/contract-config.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

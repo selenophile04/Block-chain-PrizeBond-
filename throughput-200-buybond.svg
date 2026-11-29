@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+  </style>
+  <rect width="100%" height="100%" fill="#f8fafc" />
+  <rect x="32" y="28" width="836" height="504" rx="18" fill="#ffffff" />
+  <text x="450" y="72" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">200 Attempt Buy Bond Throughput</text>
+  <text x="450" y="103" text-anchor="middle" font-size="15" fill="#64748b">Local Hardhat blockchain benchmark</text>
+
+  <line x1="130" y1="410" x2="520" y2="410" stroke="#0f172a" stroke-width="2" />
+  <line x1="130" y1="130" x2="130" y2="410" stroke="#0f172a" stroke-width="2" />
+  <line x1="130" y1="270" x2="520" y2="270" stroke="#e2e8f0" />
+  <text x="118" y="415" text-anchor="end" font-size="13" fill="#475569">0</text>
+  <text x="118" y="275" text-anchor="end" font-size="13" fill="#475569">100</text>
+  <text x="118" y="135" text-anchor="end" font-size="13" fill="#475569">200</text>
+
+  <rect x="205" y="130" width="95" height="280" rx="6" fill="#16a34a" />
+  <rect x="355" y="410" width="95" height="0" rx="6" fill="#dc2626" />
+  <text x="252" y="118" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">200</text>
+  <text x="402" y="398" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">0</text>
+  <text x="252" y="442" text-anchor="middle" font-size="15" fill="#334155">Successful</text>
+  <text x="402" y="442" text-anchor="middle" font-size="15" fill="#334155">Failed</text>
+
+  <text x="590" y="185" font-size="18" font-weight="700" fill="#0f172a">Result Summary</text>
+  <text x="590" y="225" font-size="16" fill="#334155">Attempts: 200</text>
+  <text x="590" y="258" font-size="16" fill="#334155">Success rate: 100.00%</text>
+  <text x="590" y="291" font-size="16" fill="#334155">Total time: 22.652 sec</text>
+  <text x="590" y="324" font-size="16" fill="#334155">Throughput: 8.829 TPS</text>
+  <text x="590" y="357" font-size="16" fill="#334155">Avg latency: 113.157 ms</text>
+</svg>

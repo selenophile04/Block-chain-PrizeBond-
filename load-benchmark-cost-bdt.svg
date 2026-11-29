@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+  </style>
+  
+  <defs>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="#f8fafc" />
+  <rect x="28" y="24" width="944" height="612" rx="18" fill="#ffffff" filter="url(#softShadow)" />
+  <text x="500" y="62" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">Average Transaction Cost Under Increasing Load</text>
+  <text x="500" y="91" text-anchor="middle" font-size="15" fill="#64748b">Local Hardhat blockchain benchmark</text>
+
+  
+        <line x1="105" y1="125" x2="105" y2="565" stroke="#eef2f7" />
+        <text x="105" y="599" text-anchor="middle" font-size="14" fill="#475569">50</text>
+      
+        <line x1="437.5" y1="125" x2="437.5" y2="565" stroke="#eef2f7" />
+        <text x="437.5" y="599" text-anchor="middle" font-size="14" fill="#475569">75</text>
+      
+        <line x1="770" y1="125" x2="770" y2="565" stroke="#eef2f7" />
+        <text x="770" y="599" text-anchor="middle" font-size="14" fill="#475569">100</text>
+      
+  
+        <line x1="105" y1="565" x2="770" y2="565" stroke="#e2e8f0" />
+        <text x="93" y="570" text-anchor="end" font-size="14" fill="#475569">0.00</text>
+      
+        <line x1="105" y1="455" x2="770" y2="455" stroke="#e2e8f0" />
+        <text x="93" y="460" text-anchor="end" font-size="14" fill="#475569">31.10</text>
+      
+        <line x1="105" y1="345" x2="770" y2="345" stroke="#e2e8f0" />
+        <text x="93" y="350" text-anchor="end" font-size="14" fill="#475569">62.20</text>
+      
+        <line x1="105" y1="234.99999999999994" x2="770" y2="234.99999999999994" stroke="#e2e8f0" />
+        <text x="93" y="239.99999999999994" text-anchor="end" font-size="14" fill="#475569">93.29</text>
+      
+        <line x1="105" y1="125" x2="770" y2="125" stroke="#e2e8f0" />
+        <text x="93" y="130" text-anchor="end" font-size="14" fill="#475569">124.39</text>
+      
+  <line x1="105" y1="565" x2="770" y2="565" stroke="#0f172a" stroke-width="2" />
+  <line x1="105" y1="125" x2="105" y2="565" stroke="#0f172a" stroke-width="2" />
+  <text x="437.5" y="625" text-anchor="middle" font-size="17" fill="#0f172a">Number of Attempts</text>
+  <text transform="translate(34 345) rotate(-90)" text-anchor="middle" font-size="17" fill="#0f172a">Average Cost (BDT)</text>
+  <polyline fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="105,371.6249040497293 437.5,382.3984257623756 770,382.4693094997709" />
+  <circle cx="105" cy="371.6249040497293" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+  <circle cx="437.5" cy="382.3984257623756" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+  <circle cx="770" cy="382.4693094997709" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+  <rect x="800" y="114" width="18" height="18" rx="4" fill="#2563eb" />
+  <text x="828" y="128" font-size="15" fill="#334155">Customer registration</text>
+  <polyline fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="105,125.72648708141287 437.5,126.30717109585834 770,126.59311398556338" />
+  <circle cx="105" cy="125.72648708141287" r="5.5" fill="#ffffff" stroke="#dc2626" stroke-width="3" />
+  <circle cx="437.5" cy="126.30717109585834" r="5.5" fill="#ffffff" stroke="#dc2626" stroke-width="3" />
+  <circle cx="770" cy="126.59311398556338" r="5.5" fill="#ffffff" stroke="#dc2626" stroke-width="3" />
+  <rect x="800" y="144" width="18" height="18" rx="4" fill="#dc2626" />
+  <text x="828" y="158" font-size="15" fill="#334155">Buy 1 bond</text>
+  <polyline fill="none" stroke="#16a34a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="105,125 437.5,125.8012721371494 770,126.22547312737123" />
+  <circle cx="105" cy="125" r="5.5" fill="#ffffff" stroke="#16a34a" stroke-width="3" />
+  <circle cx="437.5" cy="125.8012721371494" r="5.5" fill="#ffffff" stroke="#16a34a" stroke-width="3" />
+  <circle cx="770" cy="126.22547312737123" r="5.5" fill="#ffffff" stroke="#16a34a" stroke-width="3" />
+  <rect x="800" y="174" width="18" height="18" rx="4" fill="#16a34a" />
+  <text x="828" y="188" font-size="15" fill="#334155">Buy 1 bond limited supply</text>
+  <polyline fill="none" stroke="#7c3aed" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="105,420.9447810459452 437.5,420.85859685544995 770,420.80160893903394" />
+  <circle cx="105" cy="420.9447810459452" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3" />
+  <circle cx="437.5" cy="420.85859685544995" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3" />
+  <circle cx="770" cy="420.80160893903394" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="3" />
+  <rect x="800" y="204" width="18" height="18" rx="4" fill="#7c3aed" />
+  <text x="828" y="218" font-size="15" fill="#334155">Notification write</text>
+  <polyline fill="none" stroke="#ea580c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="105,506.91346105448525 437.5,506.91346105448525 770,506.91346105448525" />
+  <circle cx="105" cy="506.91346105448525" r="5.5" fill="#ffffff" stroke="#ea580c" stroke-width="3" />
+  <circle cx="437.5" cy="506.91346105448525" r="5.5" fill="#ffffff" stroke="#ea580c" stroke-width="3" />
+  <circle cx="770" cy="506.91346105448525" r="5.5" fill="#ffffff" stroke="#ea580c" stroke-width="3" />
+  <rect x="800" y="234" width="18" height="18" rx="4" fill="#ea580c" />
+  <text x="828" y="248" font-size="15" fill="#334155">Mark notification read</text>
+</svg>

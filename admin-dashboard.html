@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Admin Dashboard</h1>
+            <div class="header-info">
+                <span id="walletAddress"></span>
+                <span id="adminBadge" class="badge">DEPLOYER</span>
+                <a href="index.html" class="btn-logout">Logout</a>
+            </div>
+        </header>
+
+        <nav class="navbar">
+            <button class="nav-btn active" data-page="dashboard">Dashboard</button>
+            <button class="nav-btn" data-page="bondSeries">Bond Series</button>
+            <button class="nav-btn" data-page="lottery">Lottery</button>
+            <button class="nav-btn" data-page="fundRefund">Fund/Refund</button>
+        </nav>
+
+        <main>
+            <!-- Dashboard Page -->
+            <div class="page active" id="dashboardPage">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total Customers</h3>
+                        <p id="totalCustomers" class="stat-number">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Bond Series</h3>
+                        <p id="totalSeries" class="stat-number">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Contract Balance</h3>
+                        <p id="contractBalance" class="stat-number">৳0 BDT</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Bonds Sold</h3>
+                        <p id="totalSold" class="stat-number">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Unsold Bonds</h3>
+                        <p id="remainingBonds" class="stat-number">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Next Lottery</h3>
+                        <p id="nextLottery" class="stat-number">0 days</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Active Bond Series</h3>
+                    <div id="activeSeriesList"></div>
+                </div>
+            </div>
+
+            <!-- Bond Series Page -->
+            <div class="page" id="bondSeriesPage">
+                <div class="card form-card">
+                    <h3>Create Prize Bonds</h3>
+                    <p>Current bond price: <strong id="currentBondPrice">BDT 100</strong></p>
+                    <form id="createSeriesForm">
+                        <div class="form-group">
+                            <label for="seriesAmount">Amount of Bonds per Series</label>
+                            <input type="number" id="seriesAmount" min="1" required>
+                            <small class="helper-text">Creates this amount for each of the 84 fixed series.</small>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Create All 84 Series</button>
+                    </form>
+                </div>
+
+                <div class="card form-card">
+                    <h3>Update Bond Price</h3>
+                    <form id="updateBondPriceForm">
+                        <div class="form-group">
+                            <label for="newBondPrice">Bond Price (BDT)</label>
+                            <input type="number" id="newBondPrice" min="1" step="1" placeholder="100" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Update Bond Price</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Lottery Page -->
+            <div class="page" id="lotteryPage">
+                <div class="card">
+                    <h3>Lottery Management</h3>
+                    <form id="triggerLotteryForm">
+                        <div id="prizeCategoriesContainer">
+                            <div class="prize-category">
+                                <h4>First Prize</h4>
+                                <div class="form-group">
+                                    <label for="prize1Amount">Prize Amount (BDT)</label>
+                                    <input type="number" id="prize1Amount" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="prize1Winners">Number of Winners</label>
+                                    <input type="number" id="prize1Winners" value="1" min="1" required>
+                                </div>
+                            </div>
+
+                            <div class="prize-category">
+                                <h4>Second Prize</h4>
+                                <div class="form-group">
+                                    <label for="prize2Amount">Prize Amount (BDT)</label>
+                                    <input type="number" id="prize2Amount" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="prize2Winners">Number of Winners</label>
+                                    <input type="number" id="prize2Winners" value="1" min="1" required>
+                                </div>
+                            </div>
+
+                            <div class="prize-category">
+                                <h4>Third Prize</h4>
+                                <div class="form-group">
+                                    <label for="prize3Amount">Prize Amount (BDT)</label>
+                                    <input type="number" id="prize3Amount" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="prize3Winners">Number of Winners</label>
+                                    <input type="number" id="prize3Winners" value="2" min="1" required>
+                                </div>
+                            </div>
+
+                            <div class="prize-category">
+                                <h4>Fourth Prize</h4>
+                                <div class="form-group">
+                                    <label for="prize4Amount">Prize Amount (BDT)</label>
+                                    <input type="number" id="prize4Amount" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="prize4Winners">Number of Winners</label>
+                                    <input type="number" id="prize4Winners" value="2" min="1" required>
+                                </div>
+                            </div>
+
+                            <div class="prize-category">
+                                <h4>Fifth Prize</h4>
+                                <div class="form-group">
+                                    <label for="prize5Amount">Prize Amount (BDT)</label>
+                                    <input type="number" id="prize5Amount" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="prize5Winners">Number of Winners</label>
+                                    <input type="number" id="prize5Winners" value="40" min="1" required>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-danger">Trigger Lottery</button>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <h3>Lottery History</h3>
+                    <div id="lotteryHistoryList"></div>
+                </div>
+            </div>
+
+            <!-- Fund/Refund Page -->
+            <div class="page" id="fundRefundPage">
+                <div class="card form-card">
+                    <h3>Fund Contract</h3>
+                    <p>Add ETH to contract for prize payments</p>
+                    <form id="fundForm">
+                        <div class="form-group">
+                            <label for="fundAmount">Amount to Fund (BDT)</label>
+                            <input type="number" id="fundAmount" step="any" min="0" required>
+                            <small id="fundInEth" class="helper-text"></small>
+                        </div>
+                        <button type="submit" class="btn btn-success">Fund Contract</button>
+                    </form>
+                </div>
+
+                <div class="card form-card">
+                    <h3>Withdraw from Contract</h3>
+                    <p>Bond Contract Balance: <strong id="bondBalanceDisplay">৳0 BDT</strong></p>
+                    <form id="refundForm">
+                        <div class="form-group">
+                            <label for="refundAmount">Amount to Withdraw (BDT)</label>
+                            <input type="number" id="refundAmount" step="any" min="0" required>
+                            <small id="refundInEth" class="helper-text"></small>
+                        </div>
+                        <button type="submit" class="btn btn-warning">Withdraw to Wallet</button>
+                    </form>
+                </div>
+
+                <div class="card form-card">
+                    <h3>Update BDT Rate</h3>
+                    <p>Current Rate: <strong id="currentRate">1 ETH = ৳120,000 BDT</strong></p>
+                    <form id="updateRateForm">
+                        <div class="form-group">
+                            <label for="newRate">New Rate (BDT per ETH)</label>
+                            <input type="number" id="newRate" placeholder="120000" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Update Rate</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="statusMessage" class="status-message"></div>
+        </main>
+    </div>
+
+    <div id="lotteryModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Lottery Results</h2>
+            <div id="lotteryResults"></div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/contract-config.js"></script>
+    <script src="js/official-results.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

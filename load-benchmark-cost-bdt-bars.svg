@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+  </style>
+  
+  <defs>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="#f8fafc" />
+  <rect x="28" y="24" width="1144" height="672" rx="18" fill="#ffffff" filter="url(#softShadow)" />
+  <text x="600" y="62" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">Average BDT Cost by Test Case</text>
+  <text x="600" y="91" text-anchor="middle" font-size="15" fill="#64748b">Comparison by test case and attempt size</text>
+
+  
+        <line x1="110" y1="535" x2="1145" y2="535" stroke="#e2e8f0" />
+        <text x="98" y="540" text-anchor="end" font-size="14" fill="#475569">0.00</text>
+      
+        <line x1="110" y1="432.5" x2="1145" y2="432.5" stroke="#e2e8f0" />
+        <text x="98" y="437.5" text-anchor="end" font-size="14" fill="#475569">31.10</text>
+      
+        <line x1="110" y1="330" x2="1145" y2="330" stroke="#e2e8f0" />
+        <text x="98" y="335" text-anchor="end" font-size="14" fill="#475569">62.20</text>
+      
+        <line x1="110" y1="227.49999999999994" x2="1145" y2="227.49999999999994" stroke="#e2e8f0" />
+        <text x="98" y="232.49999999999994" text-anchor="end" font-size="14" fill="#475569">93.29</text>
+      
+        <line x1="110" y1="125" x2="1145" y2="125" stroke="#e2e8f0" />
+        <text x="98" y="130" text-anchor="end" font-size="14" fill="#475569">124.39</text>
+      
+  <line x1="110" y1="535" x2="1145" y2="535" stroke="#0f172a" stroke-width="2" />
+  <line x1="110" y1="125" x2="110" y2="535" stroke="#0f172a" stroke-width="2" />
+  <text transform="translate(34 330) rotate(-90)" text-anchor="middle" font-size="17" fill="#0f172a">Average Cost (BDT)</text>
+  
+        <rect x="110" y="354.8095696827023" width="61.53333333333333" height="180.1904303172977" rx="4" fill="#2563eb" />
+        <text x="140.76666666666665" y="555" text-anchor="end" transform="rotate(-46 140.76666666666665 555)" font-size="12" fill="#475569">Customer registration (50)</text>
+      
+        <rect x="179.53333333333333" y="125.67695387131653" width="61.53333333333333" height="409.3230461286835" rx="4" fill="#dc2626" />
+        <text x="210.3" y="555" text-anchor="end" transform="rotate(-46 210.3 555)" font-size="12" fill="#475569">Buy 1 bond (50)</text>
+      
+        <rect x="249.06666666666666" y="125" width="61.53333333333333" height="410" rx="4" fill="#16a34a" />
+        <text x="279.8333333333333" y="555" text-anchor="end" transform="rotate(-46 279.8333333333333 555)" font-size="12" fill="#475569">Buy 1 bond limited supply (50)</text>
+      
+        <rect x="318.6" y="400.7667277928126" width="61.53333333333333" height="134.2332722071874" rx="4" fill="#7c3aed" />
+        <text x="349.3666666666667" y="555" text-anchor="end" transform="rotate(-46 349.3666666666667 555)" font-size="12" fill="#475569">Notification write (50)</text>
+      
+        <rect x="388.1333333333333" y="480.87390689167944" width="61.53333333333333" height="54.12609310832057" rx="4" fill="#ea580c" />
+        <text x="418.9" y="555" text-anchor="end" transform="rotate(-46 418.9 555)" font-size="12" fill="#475569">Mark notification read (50)</text>
+      
+        <rect x="457.66666666666663" y="364.84853309675907" width="61.53333333333333" height="170.1514669032409" rx="4" fill="#0891b2" />
+        <text x="488.4333333333333" y="555" text-anchor="end" transform="rotate(-46 488.4333333333333 555)" font-size="12" fill="#475569">Customer registration (75)</text>
+      
+        <rect x="527.2" y="126.21804579386799" width="61.53333333333333" height="408.781954206132" rx="4" fill="#be123c" />
+        <text x="557.9666666666667" y="555" text-anchor="end" transform="rotate(-46 557.9666666666667 555)" font-size="12" fill="#475569">Buy 1 bond (75)</text>
+      
+        <rect x="596.7333333333333" y="125.74663994598012" width="61.53333333333333" height="409.2533600540199" rx="4" fill="#2563eb" />
+        <text x="627.5" y="555" text-anchor="end" transform="rotate(-46 627.5 555)" font-size="12" fill="#475569">Buy 1 bond limited supply (75)</text>
+      
+        <rect x="666.2666666666667" y="400.6864197971238" width="61.53333333333333" height="134.3135802028762" rx="4" fill="#dc2626" />
+        <text x="697.0333333333333" y="555" text-anchor="end" transform="rotate(-46 697.0333333333333 555)" font-size="12" fill="#475569">Notification write (75)</text>
+      
+        <rect x="735.8" y="480.87390689167944" width="61.53333333333333" height="54.12609310832056" rx="4" fill="#16a34a" />
+        <text x="766.5666666666666" y="555" text-anchor="end" transform="rotate(-46 766.5666666666666 555)" font-size="12" fill="#475569">Mark notification read (75)</text>
+      
+        <rect x="805.3333333333333" y="364.9145838520592" width="61.53333333333333" height="170.08541614794078" rx="4" fill="#7c3aed" />
+        <text x="836.0999999999999" y="555" text-anchor="end" transform="rotate(-46 836.0999999999999 555)" font-size="12" fill="#475569">Customer registration (100)</text>
+      
+        <rect x="874.8666666666667" y="126.48449257745676" width="61.53333333333333" height="408.51550742254324" rx="4" fill="#ea580c" />
+        <text x="905.6333333333333" y="555" text-anchor="end" transform="rotate(-46 905.6333333333333 555)" font-size="12" fill="#475569">Buy 1 bond (100)</text>
+      
+        <rect x="944.4" y="126.14191814141407" width="61.53333333333333" height="408.85808185858593" rx="4" fill="#0891b2" />
+        <text x="975.1666666666666" y="555" text-anchor="end" transform="rotate(-46 975.1666666666666 555)" font-size="12" fill="#475569">Buy 1 bond limited supply (100)</text>
+      
+        <rect x="1013.9333333333333" y="400.6333174204634" width="61.53333333333333" height="134.3666825795366" rx="4" fill="#be123c" />
+        <text x="1044.7" y="555" text-anchor="end" transform="rotate(-46 1044.7 555)" font-size="12" fill="#475569">Notification write (100)</text>
+      
+        <rect x="1083.4666666666667" y="480.87390689167944" width="61.53333333333333" height="54.12609310832057" rx="4" fill="#2563eb" />
+        <text x="1114.2333333333333" y="555" text-anchor="end" transform="rotate(-46 1114.2333333333333 555)" font-size="12" fill="#475569">Mark notification read (100)</text>
+      
+</svg>

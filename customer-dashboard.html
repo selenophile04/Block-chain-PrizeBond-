@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Customer Dashboard</h1>
+            <div class="header-info">
+                <span id="walletAddress"></span>
+                <a href="index.html" class="btn-logout">Logout</a>
+            </div>
+        </header>
+
+        <nav class="navbar">
+            <button class="nav-btn active" data-page="myBonds">My Bonds</button>
+            <button class="nav-btn" data-page="buyBond">Buy Bonds</button>
+            <button class="nav-btn" data-page="notifications">Notifications</button>
+            <button class="nav-btn" data-page="lotteryHistory">Lottery History</button>
+        </nav>
+
+        <main>
+            <!-- My Bonds Page -->
+            <div class="page active" id="myBondsPage">
+                <div class="card">
+                    <h3>My Bonds</h3>
+                    <div id="myBondsList"></div>
+                </div>
+            </div>
+
+            <!-- Buy Bond Page -->
+            <div class="page" id="buyBondPage">
+                <div class="card">
+                    <h3>Available Bond Series</h3>
+                    <div id="bondSeriesList"></div>
+                </div>
+            </div>
+
+            <!-- Notifications Page -->
+            <div class="page" id="notificationsPage">
+                <div class="card">
+                    <h3>Notifications</h3>
+                    <div id="notificationList"></div>
+                </div>
+            </div>
+
+            <!-- Lottery History Page -->
+            <div class="page" id="lotteryHistoryPage">
+                <div class="card">
+                    <h3>Previous Lotteries</h3>
+                    <div id="lotteryHistoryList"></div>
+                </div>
+            </div>
+
+            <div id="statusMessage" class="status-message"></div>
+        </main>
+    </div>
+
+    <div id="lotteryModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Lottery Winners</h2>
+            <div id="lotteryWinners"></div>
+        </div>
+    </div>
+
+    <div id="buyModal" class="modal">
+        <div class="modal-content">
+            <span class="close-buy">&times;</span>
+            <h2>Buy Bonds</h2>
+            <div id="buyModalContent"></div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/contract-config.js"></script>
+    <script src="js/official-results.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/customer-dashboard.js"></script>
+</body>
+</html>

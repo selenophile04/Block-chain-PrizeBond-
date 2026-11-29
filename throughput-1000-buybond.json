@@ -1,0 +1,10 @@
+{
+  "operation": "Buy 1 bond throughput",
+  "attempts": 200,
+  "success": 200,
+  "failed": 0,
+  "successRatePercent": 100,
+  "totalSeconds": 19.4011223,
+  "throughputTps": 10.308681987948708,
+  "avgLatencyMs": 96.9150705
+}
